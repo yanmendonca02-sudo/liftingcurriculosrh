@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lifting · Triagem de Currículos</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<style>
+  :root{
+    --paper:#F5F8F6;
+    --panel:#325E48;
+    --panel-2:#274837;
+    --ink:#1B2A22;
+    --ink-soft:#54655B;
+    --line:#C6D2CC;
+    --gold:#325E48;
+    --gold-soft:#BFE0CC;
+    --sage:#325E48;
+    --sage-bg:#E2ECE5;
+    --brick:#A23B32;
+    --brick-bg:#F5E2DF;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Source Sans 3', sans-serif;
+    line-height:1.5;
+  }
+  .wrap{max-width:920px;margin:0 auto;padding:0 24px 64px;}
+  header.top{
+    background:var(--panel);
+    color:var(--paper);
+    padding:36px 24px 30px;
+    margin-bottom:32px;
+  }
+  header.top .wrap{padding:0;display:flex;flex-direction:column;gap:6px;}
+  .brand-logo{height:34px;width:auto;margin-bottom:10px;}
+  .eyebrow{
+    font-family:'JetBrains Mono', monospace;
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--gold-soft);
+  }
+  h1{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:34px;
+    margin:0;
+    letter-spacing:-.01em;
+  }
+  .sub{color:#C7D6D2;font-size:15px;max-width:560px;}
+  .step{
+    border:1px solid var(--line);
+    border-radius:4px;
+    background:#fff;
+    margin-bottom:20px;
+    overflow:hidden;
+  }
+  .step-head{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+    padding:16px 20px;
+    border-bottom:1px solid var(--line);
+    background:#E2E8E5;
+  }
+  .step-num{
+    font-family:'JetBrains Mono', monospace;
+    font-size:13px;
+    color:var(--gold);
+    font-weight:600;
+    letter-spacing:.05em;
+  }
+  .step-title{
+    font-family:'Fraunces', serif;
+    font-size:19px;
+    font-weight:600;
+  }
+  .step-body{padding:20px;}
+  .hint{font-size:13px;color:var(--ink-soft);margin-top:6px;}
+  label.field-label{
+    display:block;
+    font-size:13px;
+    font-weight:600;
+    margin-bottom:6px;
+    color:var(--ink);
+  }
+  input[type=password], input[type=text], textarea, select{
+    width:100%;
+    font-family:'Source Sans 3', sans-serif;
+    font-size:14px;
+    padding:10px 12px;
+    border:1px solid var(--line);
+    border-radius:3px;
+    background:#FAFCFB;
+    color:var(--ink);
+  }
+  textarea{min-height:120px;resize:vertical;font-family:'JetBrains Mono',monospace;font-size:13px;}
+  .key-row{display:flex;gap:8px;}
+  .key-row input{flex:1;}
+  button{
+    font-family:'Source Sans 3', sans-serif;
+    font-weight:600;
+    font-size:14px;
+    border:1px solid var(--ink);
+    background:#fff;
+    color:var(--ink);
+    padding:9px 16px;
+    border-radius:3px;
+    cursor:pointer;
+  }
+  button:hover{background:#E2E8E5;}
+  button.primary{
+    background:var(--gold);
+    border-color:var(--gold);
+    color:#FFFFFF;
+  }
+  button.primary:hover{background:#274837;}
+  button.primary:disabled{background:#AEC4B7;border-color:#AEC4B7;cursor:not-allowed;color:#4B5C52;}
+  button.link{border:none;background:none;text-decoration:underline;padding:0;color:var(--panel-2);}
+  a.ext-link{color:var(--panel-2);}
+  .dropzone{
+    border:1.5px dashed var(--line);
+    border-radius:4px;
+    padding:24px;
+    text-align:center;
+    color:var(--ink-soft);
+    font-size:14px;
+    cursor:pointer;
+    background:#FAFCFB;
+  }
+  .dropzone.drag{border-color:var(--gold);background:#DCEBE1;}
+  #fileList{margin-top:12px;display:flex;flex-direction:column;gap:6px;}
+  .file-row{
+    display:flex;justify-content:space-between;align-items:center;
+    font-family:'JetBrains Mono',monospace;font-size:12.5px;
+    padding:6px 10px;background:#E2E8E5;border-radius:3px;
+  }
+  .file-row button{border:none;background:none;color:var(--brick);font-weight:700;padding:0 4px;font-size:14px;}
+  .row-inline{display:flex;gap:16px;align-items:flex-end;flex-wrap:wrap;}
+  .row-inline > div{flex:1;min-width:180px;}
+  #runBtn{width:100%;padding:14px;font-size:15px;margin-top:4px;}
+  #log{
+    margin-top:18px;
+    background:#0F2027;
+    color:#CFE3DC;
+    font-family:'JetBrains Mono',monospace;
+    font-size:12.5px;
+    padding:14px 16px;
+    border-radius:4px;
+    max-height:200px;
+    overflow-y:auto;
+    white-space:pre-wrap;
+    display:none;
+  }
+  #log .ok{color:#8FD1A6;}
+  #log .err{color:#E39C93;}
+  #results{margin-top:8px;}
+  .result-card{
+    border:1px solid var(--line);
+    border-radius:4px;
+    background:#fff;
+    margin-bottom:12px;
+  }
+  .result-top{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    padding:14px 18px;
+    cursor:pointer;
+  }
+  .stamp{
+    font-family:'JetBrains Mono',monospace;
+    font-weight:700;
+    font-size:11px;
+    letter-spacing:.08em;
+    padding:5px 10px;
+    border-radius:2px;
+    border:2px solid;
+    transform:rotate(-3deg);
+    white-space:nowrap;
+  }
+  .stamp.apto{color:var(--sage);border-color:var(--sage);background:var(--sage-bg);}
+  .stamp.nao{color:var(--brick);border-color:var(--brick);background:var(--brick-bg);}
+  .cand-name{font-family:'Fraunces',serif;font-weight:600;font-size:17px;flex:1;}
+  .cand-file{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--ink-soft);}
+  .score{font-family:'JetBrains Mono',monospace;font-weight:600;font-size:15px;color:var(--panel-2);}
+  .result-detail{
+    display:none;
+    padding:0 18px 18px;
+    border-top:1px solid var(--line);
+    font-size:13.5px;
+  }
+  .result-detail.open{display:block;padding-top:14px;}
+  .detail-block{margin-bottom:10px;}
+  .detail-block b{display:block;margin-bottom:3px;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-soft);}
+  .tag-list{display:flex;flex-wrap:wrap;gap:6px;}
+  .tag{background:#E2E8E5;border-radius:2px;padding:3px 8px;font-size:12.5px;}
+  #exportRow{margin-top:20px;display:none;}
+  #exportRow button{width:100%;}
+  .error-banner{
+    background:var(--brick-bg);color:var(--brick);border:1px solid var(--brick);
+    padding:10px 14px;border-radius:3px;font-size:13.5px;margin-top:12px;display:none;
+  }
+</style>
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<img src="data:image/png;base64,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" alt="Lifting" class="brand-logo">
+<span class="eyebrow">Recursos Humanos · roda no navegador</span>
+<h1>Triagem de Currículos</h1>
+<p class="sub">Cole os requisitos da vaga, jogue os currículos em PDF e deixe o Gemini avaliar cada candidato — tudo direto no seu navegador, sem servidor no meio.</p>
+</div>
+</header>
+<div class="wrap">
+<div class="step">
+<div class="step-head"><span class="step-num">01</span><span class="step-title">Chave de API do Gemini</span></div>
+<div class="step-body">
+<label class="field-label" for="apiKey">Sua chave (fica só no seu navegador, nunca é enviada a nada além da Google)</label>
+<div class="key-row">
+<input type="password" id="apiKey" placeholder="Cole sua chave aqui">
+<button id="toggleKey" type="button">mostrar</button>
+</div>
+<p class="hint">Não tem uma chave? É grátis, sem cartão de crédito: <a class="ext-link" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a></p>
+</div>
+</div>
+<div class="step">
+<div class="step-head"><span class="step-num">02</span><span class="step-title">Requisitos da vaga</span></div>
+<div class="step-body">
+<label class="field-label" for="reqText">Cole o texto ou carregue um arquivo (.pdf ou .txt)</label>
+<textarea id="reqText" placeholder="Ex: Graduação em X, 3+ anos de experiência com Y, domínio de Z..."></textarea>
+<div style="margin-top:10px;">
+<input type="file" id="reqFile" accept=".pdf,.txt" style="display:none;">
+<button type="button" id="reqFileBtn">Carregar arquivo</button>
+<span class="hint" id="reqFileName"></span>
+</div>
+</div>
+</div>
+<div class="step">
+<div class="step-head"><span class="step-num">03</span><span class="step-title">Currículos (PDF)</span></div>
+<div class="step-body">
+<div class="dropzone" id="dropzone">
+        Arraste os PDFs aqui, ou clique para escolher
+<input type="file" id="resumeInput" accept=".pdf" multiple style="display:none;">
+</div>
+<div id="fileList"></div>
+</div>
+</div>
+<div class="step">
+<div class="step-head"><span class="step-num">04</span><span class="step-title">Rodar</span></div>
+<div class="step-body">
+<div class="row-inline">
+<div>
+<label class="field-label" for="modelSel">Modelo</label>
+<select id="modelSel">
+<option value="gemini-2.5-flash" selected>gemini-2.5-flash (recomendado)</option>
+<option value="gemini-2.5-flash-lite">gemini-2.5-flash-lite (mais rápido)</option>
+</select>
+</div>
+<div>
+<label class="field-label" for="delaySel">Intervalo entre currículos</label>
+<select id="delaySel">
+<option value="1000">Rápido (1s)</option>
+<option value="3000" selected>Padrão (3s)</option>
+<option value="6000">Conservador (6s)</option>
+</select>
+</div>
+</div>
+<button id="runBtn" class="primary" type="button">Iniciar análise</button>
+<div class="error-banner" id="errorBanner"></div>
+<div id="log"></div>
+</div>
+</div>
+<div id="results"></div>
+<div id="exportRow">
+<button id="exportBtn" type="button">Baixar planilha (.xlsx)</button>
+</div>
+</div>
+<script>
+pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+const PROMPT_SISTEMA = `Você é um recrutador técnico experiente. Você recebe:
+1) os requisitos de uma vaga
+2) o texto extraído do currículo de um candidato
+Sua tarefa é avaliar o quanto o candidato atende aos requisitos.
+Responda APENAS com um JSON válido, sem markdown, sem texto antes ou depois, no formato:
+{
+  "nome_candidato": "nome extraído do currículo (ou 'Não identificado')",
+  "pontuacao": 0-100,
+  "apto": true ou false,
+  "requisitos_atendidos": ["..."],
+  "requisitos_faltando": ["..."],
+  "resumo": "1-2 frases explicando a avaliação"
+}
+Considere "apto" = true quando o candidato atende à maioria dos requisitos essenciais.
+Seja objetivo e baseie-se apenas no que está escrito no currículo.`;
+let resumeFiles = [];
+let lastResults = [];
+// --- UI: mostrar/esconder chave ---
+document.getElementById('toggleKey').addEventListener('click', () => {
+  const input = document.getElementById('apiKey');
+  const btn = document.getElementById('toggleKey');
+  if (input.type === 'password') { input.type = 'text'; btn.textContent = 'ocultar'; }
+  else { input.type = 'password'; btn.textContent = 'mostrar'; }
+});
+// --- extrair texto de PDF ---
+async function extrairTextoPdf(file) {
+  const buffer = await file.arrayBuffer();
+  const pdf = await pdfjsLib.getDocument({ data: buffer }).promise;
+  let texto = '';
+  for (let i = 1; i <= pdf.numPages; i++) {
+    const page = await pdf.getPage(i);
+    const content = await page.getTextContent();
+    texto += content.items.map(it => it.str).join(' ') + '\n';
+  }
+  return texto.trim();
+}
+// --- carregar arquivo de requisitos ---
+document.getElementById('reqFileBtn').addEventListener('click', () => document.getElementById('reqFile').click());
+document.getElementById('reqFile').addEventListener('change', async (e) => {
+  const file = e.target.files[0];
+  if (!file) return;
+  document.getElementById('reqFileName').textContent = file.name;
+  let texto;
+  if (file.name.toLowerCase().endsWith('.pdf')) {
+    texto = await extrairTextoPdf(file);
+  } else {
+    texto = await file.text();
+  }
+  document.getElementById('reqText').value = texto;
+});
+// --- upload de currículos ---
+const dropzone = document.getElementById('dropzone');
+const resumeInput = document.getElementById('resumeInput');
+dropzone.addEventListener('click', () => resumeInput.click());
+dropzone.addEventListener('dragover', (e) => { e.preventDefault(); dropzone.classList.add('drag'); });
+dropzone.addEventListener('dragleave', () => dropzone.classList.remove('drag'));
+dropzone.addEventListener('drop', (e) => {
+  e.preventDefault();
+  dropzone.classList.remove('drag');
+  addResumeFiles(e.dataTransfer.files);
+});
+resumeInput.addEventListener('change', (e) => addResumeFiles(e.target.files));
+function addResumeFiles(fileListObj) {
+  for (const f of fileListObj) {
+    if (f.name.toLowerCase().endsWith('.pdf') && !resumeFiles.some(r => r.name === f.name)) {
+      resumeFiles.push(f);
+    }
+  }
+  renderFileList();
+}
+function removeResumeFile(name) {
+  resumeFiles = resumeFiles.filter(f => f.name !== name);
+  renderFileList();
+}
+function renderFileList() {
+  const box = document.getElementById('fileList');
+  box.innerHTML = '';
+  resumeFiles.forEach(f => {
+    const row = document.createElement('div');
+    row.className = 'file-row';
+    row.innerHTML = `<span>${f.name}</span>`;
+    const btn = document.createElement('button');
+    btn.textContent = '✕';
+    btn.addEventListener('click', () => removeResumeFile(f.name));
+    row.appendChild(btn);
+    box.appendChild(row);
+  });
+}
+// --- chamada ao Gemini ---
+async function avaliarCurriculo(apiKey, modelo, requisitos, textoCurriculo) {
+  const mensagem = `REQUISITOS DA VAGA:\n${requisitos}\n\nCURRÍCULO DO CANDIDATO:\n${textoCurriculo}`;
+  const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${modelo}:generateContent`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'x-goog-api-key': apiKey },
+    body: JSON.stringify({
+      system_instruction: { parts: [{ text: PROMPT_SISTEMA }] },
+      contents: [{ parts: [{ text: mensagem }] }],
+      generationConfig: { temperature: 0, responseMimeType: 'application/json' }
+    })
+  });
+  if (!resp.ok) {
+    const errBody = await resp.text();
+    throw new Error(`HTTP ${resp.status}: ${errBody.slice(0, 200)}`);
+  }
+  const data = await resp.json();
+  const texto = data.candidates?.[0]?.content?.parts?.[0]?.text;
+  if (!texto) throw new Error('Resposta vazia da API.');
+  return JSON.parse(texto);
+}
+function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
+function logLine(text, cls) {
+  const log = document.getElementById('log');
+  log.style.display = 'block';
+  const span = document.createElement('div');
+  if (cls) span.className = cls;
+  span.textContent = text;
+  log.appendChild(span);
+  log.scrollTop = log.scrollHeight;
+}
+// --- rodar análise ---
+document.getElementById('runBtn').addEventListener('click', async () => {
+  const apiKey = document.getElementById('apiKey').value.trim();
+  const requisitos = document.getElementById('reqText').value.trim();
+  const modelo = document.getElementById('modelSel').value;
+  const delay = parseInt(document.getElementById('delaySel').value, 10);
+  const errorBanner = document.getElementById('errorBanner');
+  errorBanner.style.display = 'none';
+  if (!apiKey) return showError('Cole sua chave de API do Gemini no passo 1.');
+  if (!requisitos) return showError('Preencha os requisitos da vaga no passo 2.');
+  if (resumeFiles.length === 0) return showError('Adicione ao menos um currículo em PDF no passo 3.');
+  document.getElementById('runBtn').disabled = true;
+  document.getElementById('log').innerHTML = '';
+  document.getElementById('results').innerHTML = '';
+  document.getElementById('exportRow').style.display = 'none';
+  lastResults = [];
+  for (let i = 0; i < resumeFiles.length; i++) {
+    const file = resumeFiles[i];
+    logLine(`[${i + 1}/${resumeFiles.length}] Analisando ${file.name}...`);
+    try {
+      const texto = await extrairTextoPdf(file);
+      if (!texto) { logLine(`  ⚠ PDF vazio ou ilegível, pulando.`, 'err'); continue; }
+      const avaliacao = await avaliarCurriculo(apiKey, modelo, requisitos, texto);
+      avaliacao.arquivo = file.name;
+      lastResults.push(avaliacao);
+      logLine(`  ok — ${avaliacao.pontuacao} pts, ${avaliacao.apto ? 'APTO' : 'não apto'}`, 'ok');
+    } catch (e) {
+      logLine(`  ERRO: ${e.message}`, 'err');
+    }
+    if (i < resumeFiles.length - 1) await sleep(delay);
+  }
+  document.getElementById('runBtn').disabled = false;
+  if (lastResults.length === 0) {
+    showError('Nenhum currículo pôde ser avaliado. Veja os erros no log acima.');
+    return;
+  }
+  renderResults(lastResults);
+  document.getElementById('exportRow').style.display = 'block';
+});
+function showError(msg) {
+  const banner = document.getElementById('errorBanner');
+  banner.textContent = msg;
+  banner.style.display = 'block';
+}
+function renderResults(results) {
+  const ordenado = [...results].sort((a, b) => (b.pontuacao || 0) - (a.pontuacao || 0));
+  const box = document.getElementById('results');
+  box.innerHTML = '';
+  ordenado.forEach((r, idx) => {
+    const card = document.createElement('div');
+    card.className = 'result-card';
+    const apto = !!r.apto;
+     card.innerHTML = ` 
+      <div class="result-top" data-idx="${idx}">
+        <span class="stamp ${apto ? 'apto' : 'nao'}">${apto ? 'APTO' : 'NÃO APTO'}</span>
+        <div style="flex:1;">
+          <div class="cand-name">${escapeHtml(r.nome_candidato || 'Não identificado')}</div>
+          <div class="cand-file">${escapeHtml(r.arquivo || '')}</div>
+        </div>
+        <div class="score">${r.pontuacao ?? '—'} pts</div>
+      </div>
+      <div class="result-detail" id="detail-${idx}">
+        <div class="detail-block">
+          <b>Requisitos atendidos</b>
+          <div class="tag-list">${(r.requisitos_atendidos || []).map(t => `<span class="tag">${escapeHtml(t)}</span>`).join('') || '<span class="hint">—</span>'}</div>
+        </div>
+        <div class="detail-block">
+          <b>Requisitos faltando</b>
+          <div class="tag-list">${(r.requisitos_faltando || []).map(t => `<span class="tag">${escapeHtml(t)}</span>`).join('') || '<span class="hint">—</span>'}</div>
+        </div>
+        <div class="detail-block">
+          <b>Resumo</b>
+          <div>${escapeHtml(r.resumo || '')}</div>
+        </div>
+      </div>
+    `;
+    box.appendChild(card);
+    card.querySelector('.result-top').addEventListener('click', () => {
+      document.getElementById(`detail-${idx}`).classList.toggle('open');
+    });
+  });
+}
+function escapeHtml(str) {
+  const div = document.createElement('div');
+  div.textContent = str;
+  return div.innerHTML;
+}
+// --- exportar xlsx ---
+document.getElementById('exportBtn').addEventListener('click', () => {
+  const ordenado = [...lastResults].sort((a, b) => (b.pontuacao || 0) - (a.pontuacao || 0));
+  const linhas = ordenado.map(r => ({
+    'Arquivo': r.arquivo || '',
+    'Candidato': r.nome_candidato || 'Não identificado',
+    'Pontuação': r.pontuacao ?? '',
+    'Apto?': r.apto ? 'Sim' : 'Não',
+    'Requisitos Atendidos': (r.requisitos_atendidos || []).join('; '),
+    'Requisitos Faltando': (r.requisitos_faltando || []).join('; '),
+    'Resumo': r.resumo || ''
+  }));
+  const ws = XLSX.utils.json_to_sheet(linhas);
+  ws['!cols'] = [{ wch: 24 }, { wch: 22 }, { wch: 10 }, { wch: 8 }, { wch: 35 }, { wch: 35 }, { wch: 45 }];
+  const wb = XLSX.utils.book_new();
+  XLSX.utils.book_append_sheet(wb, ws, 'Candidatos');
+  XLSX.writeFile(wb, 'candidatos.xlsx');
+});
+</script>
+</body>
+</html>
